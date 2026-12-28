@@ -1,0 +1,5 @@
+name: kev
+version: 0.2.0
+description: >
+  Scores Hermes history with a local Kev decision model via llama.cpp System One.
+  Falls back to Hermes' built-in compressor when the scorer is unavailable.
